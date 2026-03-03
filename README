@@ -1,0 +1,9 @@
+## Run Locally
+
+docker compose up --build
+
+Frontend:
+http://localhost:5500
+
+Backend:
+http://localhost:8000/metrics
